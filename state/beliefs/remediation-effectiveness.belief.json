@@ -5,15 +5,15 @@
   "evidence": {
     "supporting": [
       {
-        "source": "ml-feedback-recommendation 8c09500f-cc17-4202-95fc-fa4de7d45303",
+        "source": "ml-feedback-recommendation 5d654163-e772-44b6-ad63-73c3dad72033",
         "claim": "Across 8 outcome-bearing PDCA records: abandon=0.0(n=2), proactive=0.0(n=2), standardize=1.0(n=4). Automation candidates: ['standardize']. Sample sizes are small \u00e2\u20ac\u201d rates are directional, not conclusive.",
-        "timestamp": "2026-12-29T16:05:28Z",
+        "timestamp": "2026-12-30T17:03:07Z",
         "reliability": 0.9
       }
     ],
     "contradicting": []
   },
-  "last_updated": "2026-12-29T16:05:28Z",
+  "last_updated": "2026-12-30T17:03:07Z",
   "evaluated_by": "demerzel",
   "strategy_success_rates": {
     "abandon": {
@@ -66,5 +66,5 @@
     }
   ],
   "risk_classes_modified": 0,
-  "source_recommendation": "8c09500f-cc17-4202-95fc-fa4de7d45303"
+  "source_recommendation": "5d654163-e772-44b6-ad63-73c3dad72033"
 }
